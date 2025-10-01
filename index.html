@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-Submission</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            border: 1px solid #ff9933;
+
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select {
+            width: calc(100% - 20px);
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="file"] {
+            padding: 5px 0;
+        }
+
+        .radio {
+            display: inline-block;
+            margin-right: 15px;
+            font-weight: normal;
+        }
+
+        button {
+            background-color: #c79b70;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #e9af76;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Assignment submission</h1>
+        <form>
+            <div class="form">
+                <label for="fullName">Full Name:</label>
+                <input id="fullName" name="fullName" placeholder="E.g.ushantha ">
+            </div>
+            <div class="form">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="E.g.Ushanthamr@example.com">
+            </div>
+            <div class="form">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="E.g.076-123-451">
+            </div>
+            <div class="form">
+                <label>Gender:</label>
+                <div class="radio">
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label>Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label>Female</label>
+                    <input type="radio" name="gender" value="other">
+                    <label>Other</label>
+                </div>
+            </div>
+            <div class="form-">
+                <label for="course">Select Course:</label>
+                <select id="course" name="course">
+                    <option value="">--choose--</option>
+                    <option value="course1">Course 1</option>
+                    <option value="course2">Course 2</option>
+                    <option value="course3">Course 3</option>
+                </select>
+            </div>
+            <div class="form">
+                <label>Upload Assignment:</label>
+                <input type="file" id="assignment" name="assignment">
+            </div>
+            <div class="form">
+                <label>Comments / Notes:</label>
+                <textarea name="comments" placeholder="Write something if needed..."></textarea>
+            </div>
+            <div class="form">
+                <input type="checkbox" id="terms">
+                <label>I agree to the submission terms</label>
+            </div>
+            <button type="submit">Submit Assignment</button>
+        </form>
+    </div>
+</body>
+
+</html>
